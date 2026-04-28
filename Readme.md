@@ -1,20 +1,25 @@
-# ContactsManager
+# Projet ContactsManager
 
 ## Description
-Ce projet est une application Java simple permettant de gérer une liste de contacts. Il a été développé dans le cadre d'un exercice de programmation orientée objet.
+`ContactsManager` est une application de console Java simple permettant de gérer un répertoire téléphonique. Ce projet a été réalisé pour démontrer la création d'objets, l'utilisation de constructeurs, et la manipulation de tableaux en programmation orientée objet.
 
 ## Fonctionnalités
-- Ajout de contacts avec nom et numéro de téléphone.
-- Stockage interne dans un tableau d'objets.
-- Recherche de contacts par nom.
+- Création et instanciation de contacts (Nom et Numéro de téléphone).
+- Ajout de contacts dans un gestionnaire (`ContactsManager`).
+- Recherche d'un contact par son nom et affichage de ses coordonnées.
 
-## Configuration requise
-- **IDE** : IntelliJ IDEA (sans Maven/Gradle).
-- **JDK** : Version 11 ou supérieure.
+## Structure du code
+Le projet est divisé en trois classes principales :
+1. **`Contact`** : Le modèle de données définissant un contact.
+2. **`ContactsManager`** : Le système de gestion qui stocke les contacts dans un tableau et gère la logique de recherche.
+3. **`Main`** : Le point d'entrée du programme contenant les données de test.
 
-## Installation et Exécution
-1. Clonez le dépôt sur votre machine.
-2. Ouvrez IntelliJ IDEA.
-3. Allez dans `File > Open` et sélectionnez le dossier du projet.
-4. Assurez-vous que le SDK est bien configuré dans `File > Project Structure`.
-5. Exécutez la classe `Main.java`.
+## Instructions d'exécution
+Pour exécuter ce projet localement sans erreurs :
+1. Assurez-vous d'avoir le JDK (Java Development Kit) installé sur votre machine.
+2. Clonez ce dépôt GitHub.
+3. Ouvrez un terminal dans le dossier du projet.
+4. Compilez les fichiers Java avec la commande :
+   `javac Main.java ContactsManager.java Contact.java`
+5. Exécutez le programme compilé avec :
+   `java Main`
